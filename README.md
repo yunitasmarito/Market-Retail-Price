@@ -1,4 +1,4 @@
-# MRP – Analisis Harga Penjualan Mobil Bekas (Model Retail Price)
+# MRP – Analisis Depresiasi Harga Mobil (Model Retail Price)
 
 Notebook ini menganalisis tingkat depresiasi harga jual mobil bekas menggunakan **regresi eksponensial** untuk mengestimasi metrik **t50**, yaitu waktu yang dibutuhkan harga jual kendaraan untuk turun hingga **50%** dari nilai awalnya.
 
